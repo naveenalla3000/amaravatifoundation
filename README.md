@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Amaravati Foundation Website
 
-## Getting Started
+Premium, modern, conversion-focused website for Amaravati Foundation (Education & Health Trust), built with Next.js App Router and Tailwind CSS.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- clsx + tailwind-merge
+
+## Project Structure
+
+```txt
+app/
+components/
+components/ui/
+data/
+lib/
+public/images/
+styles/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages Included
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Home
+- About Us
+- Education Programs
+- Medical Tourism
+- Impact Stories
+- Blog
+- Donate
+- Partnerships
+- Contact
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Local Development
 
-## Learn More
+```bash
+npm install
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Open `http://localhost:3000`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Build & Production
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-## Deploy on Vercel
+## Deployment (Vercel)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push the project to a Git repository.
+2. Import the repository into Vercel.
+3. Use default framework settings (`Next.js`).
+4. Deploy.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+
+- Uses `next/font` for optimized typography (`Playfair Display` + `Inter`).
+- Uses `next/image` with configured remote image domains (`Unsplash`, `Pexels`).
+- All route pages include metadata and Open Graph tags.
